@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run current solution",
+      "type": "process",
+      "command": "java",
+      "args": ["--enable-preview", "${file}"],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "focus": true, "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}
