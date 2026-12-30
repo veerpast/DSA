@@ -1,7 +1,13 @@
 {
-  "java.project.sourcePaths": ["src"],
+  "java.project.sourcePaths": [
+    "src"
+  ],
   "java.project.outputPath": "bin",
   "java.debug.settings.vmArgs": "--enable-preview",
   "java.debug.settings.console": "integratedTerminal",
-  "files.exclude": { "**/*.class": true, "bin": true }
+  "files.exclude": {
+    "**/*.class": true,
+    "bin": true,
+    ".github/modernize": true
+  }
 }

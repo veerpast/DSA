@@ -2,7 +2,7 @@
 //  if user enters negative number then show error and exit
 
 
-package Practice;
+package practice;
 
 import java.util.Scanner;
 
